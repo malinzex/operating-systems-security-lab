@@ -418,49 +418,49 @@ The following screenshots document my practical exercises and the commands I use
 
 ### Screenshot 1: Linux Lab Environment and Setup
 
-![Linux Lab Setup](screenshots/01-linux-lab-setup.png)
+![Linux Lab Setup](01-linux-lab-setup.png)
 
 This screenshot shows my Linux environment, navigation through the lab directories, and the setup of the Nova Finance practical environment.
 
 ### Screenshot 2: User Access and Payroll Directory
 
-![User Access](screenshots/02-user-access-and-payroll.png)
+![User Access](02-user-access-and-payroll.png)
 
 Here, I demonstrated switching to the authorized finance user and navigating through the finance and payroll directories.
 
 ### Screenshot 3: Initial File Permission Audit
 
-![Initial Permissions](screenshots/03-initial-file-permissions.png)
+![Initial Permissions](03-initial-file-permissions.png)
 
 This screenshot captures my inspection of the payroll file permissions using `ls -l`. The original permission exposed the file to read access by Others.
 
 ### Screenshot 4: Permission Calculation
 
-![Permission Calculation](screenshots/04-permission-calculation.png)
+![Permission Calculation](04-permission-calculation.png)
 
 This screenshot documents how I calculated the required permission value of `640` based on the access requirements for the owner, group, and others.
 
 ### Screenshot 5: Applying Permission Remediation
 
-![Chmod Remediation](screenshots/05-chmod-remediation.png)
+![Chmod Remediation](05-chmod-remediation.png)
 
 Here, I applied the `chmod 640` command using administrative privileges to correct the excessive permissions.
 
 ### Screenshot 6: Verifying Updated Permissions
 
-![Permission Verification](screenshots/06-permission-verification.png)
+![Permission Verification](06-permission-verification.png)
 
 This screenshot shows the verification process after remediation. The expected permission changed from `-rw-r--r--` to `-rw-r-----`.
 
 ### Screenshot 7: Windows Running Services Inspection
 
-![Windows Services](screenshots/07-windows-service-inspection.png)
+![Windows Services](07-windows-service-inspection.png)
 
 This screenshot demonstrates my use of PowerShell to inspect running Windows services and understand their relevance to endpoint security.
 
 ### Screenshot 8: Windows Access Control List Inspection
 
-![Windows ACL](screenshots/08-windows-acl-inspection.png)
+![Windows ACL](08-windows-acl-inspection.png)
 
 Here, I used PowerShell's `Get-Acl` command to inspect the Access Control List of a Windows directory.
 
