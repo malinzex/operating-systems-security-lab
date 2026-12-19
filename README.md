@@ -189,7 +189,6 @@ pwd
 ls
 cd Desktop
 ls
-ls -a
 cd Nova
 ls
 ```
